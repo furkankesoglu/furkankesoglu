@@ -27,6 +27,7 @@ These figures describe the scale of the automotive aftermarket operation I help 
 
 | Project | Focus |
 | --- | --- |
+| [AI Operations Control Center](https://github.com/furkankesoglu/ai-operations-control-center) | SLA monitoring, workload prioritization, capacity planning, operational risk and modeled automation impact |
 | [Marketplace Operations Simulator](https://github.com/furkankesoglu/marketplace-operations-simulator) | Freelancer allocation, capacity planning, quality control, delivery performance and scenario analysis |
 | [Spare Parts Inventory](https://github.com/furkankesoglu/spare-parts-inventory) | Automotive spare-parts inventory backend using FastAPI and PostgreSQL |
 | [Atlas AI Coach](https://github.com/furkankesoglu/atlas-ai-coach) | AI coaching project |
