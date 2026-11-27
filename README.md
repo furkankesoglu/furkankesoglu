@@ -27,6 +27,7 @@ These figures describe the scale of the automotive aftermarket operation I help 
 
 | Project | Focus |
 | --- | --- |
+| [SaaS Product Analytics](https://github.com/furkankesoglu/saas-product-analytics) | Subscription revenue, acquisition funnels, churn, unit economics and cohort retention |
 | [Business Process Automation Hub](https://github.com/furkankesoglu/business-process-automation) | Workflow design, conditional routing, human approval gates and execution audit logs |
 | [Supply Chain Intelligence](https://github.com/furkankesoglu/supply-chain-intelligence) | Demand forecasting, ABC/XYZ segmentation, safety stock, reorder points, purchase planning and supplier performance |
 | [AI Operations Control Center](https://github.com/furkankesoglu/ai-operations-control-center) | SLA monitoring, workload prioritization, capacity planning, operational risk and modeled automation impact |
